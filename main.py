@@ -6,20 +6,19 @@ Writes one funny one-line excuse for replying "k" to a three-paragraph
 message to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback: /output/entry.txt).
 Stdlib only, no network, fully deterministic.
 
-Why this line: it is specific (read it three times, drafted a reply twice
-as long, then deleted it), vivid (a thumb with stage fright), and the
-punchline lands on the last beat — the letter k itself is the only one
-brave enough to show up. The joke is the gap between the effort poured
-into the reply and the single letter that survived it.
+Why this line: one mechanism instead of two — no stated emotion, no
+double setup. The three paragraphs deserved a speech; the thumb, put in
+charge, held a vote, panicked, and the letter k won it by exactly one.
+Specific: three paragraphs, a vote, a one-vote margin. Vivid (a thumb
+running an election), and the punchline is the final beat: k won by one.
 """
 
 import os
 import sys
 
 LINE = (
-    "I read it three times, teared up, wrote a reply twice as long, "
-    "then deleted it \u2014 my thumb got stage fright and k was the only "
-    "letter brave enough to show up."
+    "Your three paragraphs deserved a speech. My thumb held a vote, "
+    "panicked, and k won by one."
 )
 
 
